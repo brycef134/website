@@ -1,0 +1,29 @@
+@charset "utf-8";
+
+body{
+	background-color: wheat;
+}
+
+img {
+	width: 300px;
+}
+
+img:hover {
+	border: dotted 5px purple;
+	width: 400px;
+	border-radius: 70%;
+}
+
+h1{
+	text-decoration: underline wavy 5px salmon;
+	color: purple;
+	letter-spacing: -2px;
+	word-spacing: 5px;
+	text-shadow: 2px 2px 5px black;
+}
+
+ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
